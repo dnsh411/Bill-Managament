@@ -1,0 +1,20 @@
+{
+  "name": "inventory-bills-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Inventory & Bills Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "csv-parse": "^6.2.1",
+    "csv-parser": "^3.0.0",
+    "express": "^4.19.2",
+    "inventory-bills-app": "file:..",
+    "multer": "^1.4.5-lts.1",
+    "sqlite3": "^5.1.7",
+    "xlsx": "^0.18.5"
+  }
+}

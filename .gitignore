@@ -1,0 +1,7 @@
+node_modules 
+dist
+.vite
+.env
+backend/database.sqlite
+backend/*.sqlite
+frontend/dist
